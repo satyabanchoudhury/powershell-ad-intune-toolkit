@@ -1,0 +1,4 @@
+FirstName,LastName,Title,Department,Office,Manager,OU,Groups
+Asha,Verma,IT Support Engineer,IT,SITE-1,it.manager,"OU=Users,OU=SITE-1,DC=contoso,DC=local",GG-IT-Staff;GG-VPN-Users
+Rahul,Mehta,Accountant,Finance,SITE-1,finance.lead,"OU=Users,OU=SITE-1,DC=contoso,DC=local",GG-Finance;GG-Printers-SITE1
+Neha,Iyer,Sales Executive,Sales,SITE-2,sales.manager,"OU=Users,OU=SITE-2,DC=contoso,DC=local",GG-Sales;GG-VPN-Users
